@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simple Calculator — Naman Mahore</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="calculator">
+    <h1>Simple Calculator</h1>
+
+    <div class="field">
+      <label for="num1">First Number</label>
+      <input id="num1" type="number" step="any" placeholder="Enter first number">
+    </div>
+
+    <div class="field">
+      <label for="num2">Second Number</label>
+      <input id="num2" type="number" step="any" placeholder="Enter second number">
+    </div>
+
+    <div class="buttons">
+      <button type="button" id="btn-add" data-op="add">Add (+)</button>
+      <button type="button" id="btn-sub" data-op="subtract">Subtract (-)</button>
+      <button type="button" id="btn-mul" data-op="multiply">Multiply (×)</button>
+      <button type="button" id="btn-div" data-op="divide">Divide (÷)</button>
+    </div>
+
+    <p class="result-box" role="status" aria-live="polite">
+      Result: <strong id="result">—</strong>
+    </p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

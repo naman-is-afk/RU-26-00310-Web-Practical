@@ -1,0 +1,4 @@
+{
+  "configSource": "../config.js",
+  "description": "Central placeholder configuration lives in ../config.js to avoid duplicate values."
+}

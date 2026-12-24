@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title data-cfg="studentName">Naman Mahore</title>
+  <link rel="icon" href="data:,">
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 2.5rem 1.5rem;
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      font-size: 0.9375rem;
+      line-height: 1.65;
+      background-color: #DCE4EC;
+      background-image: linear-gradient(135deg, #DDE6F0 0%, #DCE4EC 50%, #D6E1EC 100%);
+      min-height: 100vh;
+      color: #1F2937;
+    }
+    h1, h2 {
+      font-family: 'Plus Jakarta Sans', 'Inter', system-ui, -apple-system, sans-serif;
+      color: #173254;
+    }
+  </style>
+</head>
+<body>
+  <!-- Practical 1: Basic Personal Profile Webpage -->
+  <main>
+    <h1 data-cfg="studentName">Personal Profile</h1>
+
+    <p>
+      <b>About Me:</b> <span data-cfg="profileBio"></span>
+      Currently pursuing <i><span data-cfg="courseName"></span></i> at
+      <u><span data-cfg="universityName"></span></u> (<span data-cfg="city"></span>).
+    </p>
+
+    <h2>Educational Qualifications</h2>
+    <ol>
+      <li data-cfg="qualifications.0"></li>
+      <li data-cfg="qualifications.1"></li>
+      <li data-cfg="qualifications.2"></li>
+    </ol>
+  </main>
+
+  <script src="../config.js"></script>
+</body>
+</html>
